@@ -1,0 +1,37 @@
+{
+  "handlers":[
+    {
+      "type":"event",
+      "event":"player_join",
+      "position":0,
+      "operations":[
+        {
+          "action":"set_variable_value",
+          "values":[
+            {
+              "name":"variable",
+              "value":{
+                "type":"variable",
+                "variable":"a",
+                "scope":"local"
+              }
+            },
+            {
+              "name":"value",
+              "value":{
+                "type":"array",
+                "values":[
+                  {
+                    "type":"text",
+                    "text":"\u0026cText",
+                    "parsing":"legacy"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
